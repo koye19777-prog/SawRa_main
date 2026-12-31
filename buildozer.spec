@@ -5,7 +5,7 @@ package.domain = org.example
 source.dir = .
 source.include_exts = py,kv,png,jpg,atlas
 version = 0.1.0
-requirements = python3,kivy==2.3.1,requests,cryptography
+requirements = python3,kivy==2.3.1,requests
 orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET
