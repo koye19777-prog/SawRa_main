@@ -1,9 +1,6 @@
-DATABASE_URL = os.getenv("DATABASE_URL")
-if not DATABASE_URL:
-    raise RuntimeError("DATABASE_URL must be set")
-
-
 import os
+
+
 
 from sqlalchemy import (
     create_engine,
@@ -19,10 +16,11 @@ from sqlalchemy.orm import (
     relationship,
 )
 
-DATABASE_URL = os.getenv(
-    "DATABASE_URL",
-    "sqlite:///./vault.db",
-)
+DATABASE_URL = os.getenv("DATABASE_URL")
+if not DATABASE_URL:
+    raise RuntimeError("DATABASE_URL must be set")
+
+
 
 connect_args = {}
 
