@@ -1,0 +1,25 @@
+# Python / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.pem
+*.key
+
+# Buildozer / Android
+.buildozer/
+bin/
+
+# OS / editors
+.DS_Store
+Thumbs.db
