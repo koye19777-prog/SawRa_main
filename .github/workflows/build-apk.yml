@@ -44,6 +44,8 @@ jobs:
             yes | "${SDKM}" --sdk_root="${SDK_ROOT}" --licenses || true
             "${SDKM}" --sdk_root="${SDK_ROOT}" "platform-tools" "platforms;android-35" "build-tools;35.0.0"
           fi
+          mkdir -p /home/runner/.buildozer/android/platform
+          ln -sfn "${SDK_ROOT}" /home/runner/.buildozer/android/platform/android-sdk
           buildozer -v android debug
 
       - name: Upload APK artifact
